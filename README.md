@@ -10,7 +10,7 @@ A shovel copy of the Jackhammer.
   - 10 Electronics
   - 10 Platinum Ingot
   - 50 Aluminium Screw
-- Requires Jackhammer blueprint unlock
+- Requires Jackhammer blueprint unlock and feature level DangerousHorizons
 
 ## Install
 
